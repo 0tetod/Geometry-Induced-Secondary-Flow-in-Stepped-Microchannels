@@ -88,3 +88,13 @@ The resulting field represents one-pitch-averaged secondary-flow velocity of ide
 Hyo Geun Yun  
 Department of Biomedical Engineering, Hanyang University  
 Email: yhg0971@gmail.com
+
+## Reference
+
+This analysis was developed with reference to the following study on geometry-induced secondary flow and inertial focusing:
+
+A. J. Chung, D. R. Gossett, and D. Di Carlo,  
+“Three Dimensional, Sheathless, and High-Throughput Microparticle Inertial Focusing Through Geometry-Induced Secondary Flows,”  
+*Small*, vol. 9, no. 5, pp. 685–690, 2013.  
+[https://doi.org/10.1002/smll.201202413](https://doi.org/10.1002/smll.201202413)
+
