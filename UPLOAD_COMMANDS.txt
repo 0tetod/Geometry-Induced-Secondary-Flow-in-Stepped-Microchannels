@@ -1,0 +1,11 @@
+Suggested repository name:
+one-pitch-transverse-velocity-field
+
+After creating an empty GitHub repository, run:
+
+git init
+git add .
+git commit -m "Add one-pitch transverse velocity analysis"
+git branch -M main
+git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/one-pitch-transverse-velocity-field.git
+git push -u origin main
